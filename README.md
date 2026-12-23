@@ -2,7 +2,7 @@
 
 This is a list of the questions I sent to Telegraph's evaluation pool during Season II Part 2, with a command that checks it against Telegraph's own records.
 
-On 23 December 2026, 25,208 of them counted, across 130 of the 136 task types.
+On 23 December 2026, 26,596 of them counted, across 130 of the 136 task types.
 
 ## Check it yourself
 
@@ -12,28 +12,28 @@ You need Node 18 or newer. There is nothing to install and no key.
 node check.mjs
 ```
 
-It asks Telegraph for every record from my wallet, recomputes the fingerprint of each batch and compares. On 23 December it took 10 seconds and printed:
+It asks Telegraph for every record from my wallet, recomputes the fingerprint of each batch and compares. On 23 December it took under a minute and printed:
 
 ```
-Batches that match the live records: 559 of 559
-Records sent since 17 December 2026: 43448
-Counting now: 25208 (inventory: 25208)
+Batches that match the live records: 670 of 670
+Records sent since 17 December 2026: 45265
+Counting now: 26596 (inventory: 26596)
 Task types with a counting record: 130, with 10 or more: 121
 ```
 
 The counting number moves because Telegraph is still reading some of the questions. If I send more later, the totals go up and the batches listed here still match.
 
-## Where the 43,448 records stand
+## Where the 45,265 records stand
 
 | State | Records |
 |---|---|
-| Count (admitted or eligible) | 25,208 |
-| Waiting for Telegraph's check or a pool limit | 8,760 |
-| Held for a person to review | 6,709 |
-| Rejected | 2,757 |
-| Replaced by a newer record | 14 |
+| Count (admitted or eligible) | 26,596 |
+| Waiting for Telegraph's check or a pool limit | 8,670 |
+| Held for a person to review | 7,170 |
+| Rejected | 2,814 |
+| Replaced by a newer record | 15 |
 
-The rejections were 1,514 questions off the subject, 772 answers under the minimum length, 451 too close to a question already in the pool and 20 data sources Telegraph could not read.
+The rejections were 1,562 questions off the subject, 772 answers under the minimum length, 460 too close to a question already in the pool and 20 data sources Telegraph could not read.
 
 I also sent 8,086 records in November. They are not in any number here, because Part 2 started on 17 December.
 
@@ -41,19 +41,19 @@ I also sent 8,086 records in November. They are not in any number here, because 
 
 | Kind | Counting records |
 |---|---|
-| Public datasets | 15,377 |
-| Public records and live APIs | 7,727 |
-| Sample data written for the question, marked synthetic | 1,969 |
+| Public datasets | 15,604 |
+| Public records and live APIs | 7,957 |
+| Sample data written for the question, marked synthetic | 2,900 |
 | Datasets of human conversations | 31 |
 | Live data sources for prices, rates and temperatures | 104 |
 
-`SOURCES.csv` names all of them with the licence each one states. The biggest are NFL game records (1,689), the GLEIF company register (1,499), US government purchase orders (1,385) and SEC filings (1,037).
+`SOURCES.csv` names all of them with the licence each one states. The biggest are NFL game records (1,689), the GLEIF company register (1,499), US government purchase orders (1,389) and SEC filings (1,037).
 
 ## How the answers were checked
 
 | Check | Result |
 |---|---|
-| Every question matched by fingerprint to the file it was sent from | 43,310 of 43,310 |
+| Every question matched by fingerprint to the file it was sent from | 45,127 of 45,127 |
 | Company, paper and purchase order answers looked up again at the source | 100 of 100 match |
 | SEC filing answers looked up again | 22 match, 3 could not be read by the checker |
 | NFL answers compared with nflverse-data, 22 December | 1,112 of 1,112 match |
@@ -78,9 +78,10 @@ The first set separates them a little. The newer set does not. It fills gaps in 
 
 ## Known limits
 
-- 2,083 counting questions come from sources whose terms do not clearly allow this use: XSum (732), MRPC (435), DefiLlama (348), Inspec (263), Bitstamp (185) and football-data.co.uk (120). They are in the inventory, and I leave them out of my claim. That leaves 23,125.
+- 2,083 counting questions come from sources whose terms do not clearly allow this use: XSum (732), MRPC (435), DefiLlama (348), Inspec (263), Bitstamp (185) and football-data.co.uk (120). They are in the inventory, and I leave them out of my claim. That leaves 24,513.
 - Some other datasets state no licence or list it as unknown. `SOURCES.csv` marks each one.
-- On 23 December I tested the 112 task types that were large enough. In 9 of them a simple word or length trick picks the better answer more often than it should. Those 9 hold 4,037 counting questions. The largest are smart contract audits (710), IP reputation (695) and purchase orders (624). I also sent questions where the opposite answer is right. Some of those passed the check but do not count yet, because one wallet can hold at most half of a task type.
+- On 23 December I tested the 113 task types that were large enough. In 10 of them a simple word or length trick picks the better answer more often than it should. Those 10 hold 4,517 counting questions. The largest are IP reputation (807), smart contract audits (710) and purchase orders (628). I also sent questions where the opposite answer is right. Some of those passed the check but do not count yet, because one wallet can hold at most half of a task type.
+- 931 of the sample data questions were written late on 23 December. The arithmetic in some was computed by code, but most were only reread by the AI assistant that wrote them.
 - 672 SEC filing questions ask for the latest filing without giving a date, so their answers can go out of date.
 - Most of the fact checks use VitaminC, which edits its evidence on purpose. Those verdicts hold only for the source text given.
 - 41 driving time questions compare with OpenStreetMap routing times without saying so. Those times can run slower than other map services.

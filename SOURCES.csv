@@ -1,17 +1,17 @@
 source,questions_that_count,licence
-written by us,1776,own work
+written by us,2707,own work
 search.gleif.org,1499,CC0 1.0
-www.usaspending.gov,1385,US government work
-github.com/nflverse/nfldata,1123,none stated; the same results are in nflverse-data (CC BY 4.0)
+www.usaspending.gov,1389,US government work
+github.com/nflverse/nfldata,1123,none stated
 www.sec.gov,1037,US government work
 huggingface.co/datasets/tals/vitaminc,939,cc-by-sa-3.0
-github.com/Neo23x0/signature-base,906,Detection Rule License 1.1
+github.com/Neo23x0/signature-base,918,Detection Rule License 1.1
 huggingface.co/datasets/google-research-datasets/nq_open,800,cc-by-sa-3.0
 huggingface.co/datasets/mandarjoshi/trivia_qa,743,listed as unknown
 huggingface.co/datasets/google-research-datasets/paws,735,"own terms, see dataset page"
 huggingface.co/datasets/EdinburghNLP/xsum,732,listed as unknown
+github.com/stamparm/ipsum,716,Unlicense
 sanctionslist.ofac.treas.gov,711,US government work
-github.com/stamparm/ipsum,695,Unlicense
 huggingface.co/datasets/msc-smart-contract-auditing/audits-with-reasons,693,mit
 open-meteo.com,615,CC BY 4.0
 doi.org,573,"public record or API, site terms apply"
@@ -21,25 +21,26 @@ huggingface.co/datasets/SetFit/mrpc,435,none stated
 blockstream.info,433,"public record or API, site terms apply"
 api.weather.gov,411,US government work
 huggingface.co/datasets/PolyAI/banking77,386,cc-by-4.0
+github.com/python/peps,385,none stated
 github.com/venelinkochev/bin-list-data,379,CC-BY-4.0
-github.com/python/peps,327,none stated
+huggingface.co/datasets/DFKI-SLT/few-nerd,356,cc-by-sa-4.0
 huggingface.co/datasets/aadityaubhat/GPT-wiki-intro,322,"Creative Commons, version not stated"
-huggingface.co/datasets/DFKI-SLT/few-nerd,315,cc-by-sa-4.0
 etherscan.io,306,"public record or API, site terms apply"
 huggingface.co/datasets/heegyu/news-category-dataset,276,cc-by-4.0
 huggingface.co/datasets/Jinyan1/COLING_2025_MGT_en,269,none stated
 huggingface.co/datasets/midas/inspec,263,none stated
 nvd.nist.gov,251,US government work
+polygonscan.com,245,"public record or API, site terms apply"
+dns.google,238,"public record or API, site terms apply"
 huggingface.co/datasets/copenlu/fever_gold_evidence,237,"cc-by-sa-3.0,gpl-3.0"
 data.worldbank.org,231,CC BY 4.0
 ftp.apnic.net,212,"public record or API, site terms apply"
-dns.google,208,"public record or API, site terms apply"
-basescan.org,191,"public record or API, site terms apply"
+basescan.org,201,"public record or API, site terms apply"
 www.bitstamp.net,185,"public record or API, site terms apply"
-polygonscan.com,173,"public record or API, site terms apply"
-bscscan.com,156,"public record or API, site terms apply"
+arbiscan.io,169,"public record or API, site terms apply"
+bscscan.com,163,"public record or API, site terms apply"
+optimistic.etherscan.io,157,"public record or API, site terms apply"
 defillama.com,155,"public record or API, site terms apply"
-optimistic.etherscan.io,146,"public record or API, site terms apply"
 router.project-osrm.org,136,"public record or API, site terms apply"
 bmrs.elexon.co.uk,134,"public record or API, site terms apply"
 www.atticusprojectai.org,120,"public record or API, site terms apply"
@@ -47,7 +48,6 @@ huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-data
 www.football-data.co.uk,120,"public record or API, site terms apply"
 rajpurkar.github.io,120,"public record or API, site terms apply"
 huggingface.co/datasets/cardiffnlp/tweet_eval,120,listed as unknown
-arbiscan.io,109,"public record or API, site terms apply"
 github.com/google-research/google-research,106,Apache-2.0
 huggingface.co/datasets/OxAISH-AL-LLM/wiki_toxic,100,cc0-1.0
 huggingface.co/datasets/Helsinki-NLP/opus-100,100,listed as unknown
@@ -62,18 +62,21 @@ archive.org,84,"public record or API, site terms apply"
 huggingface.co/datasets/bigcode/humanevalpack,83,mit
 huggingface.co/datasets/google/boolq,80,cc-by-sa-3.0
 pe.usps.com,71,"public record or API, site terms apply"
+gnosisscan.io,62,"public record or API, site terms apply"
 docs.chainalysis.com,60,"public record or API, site terms apply"
 docs.pytest.org,59,"public record or API, site terms apply"
-gnosisscan.io,56,"public record or API, site terms apply"
 sre.google,55,"public record or API, site terms apply"
+api.github.com,50,"public record or API, site terms apply"
+github.com/telegraphprotocol/telegraph-docs,39,none stated
+developers.google.com,37,"public record or API, site terms apply"
 data.elexon.co.uk,36,"public record or API, site terms apply"
 huggingface.co/datasets/OpenAssistant/oasst2,31,apache-2.0
 meri.digitraffic.fi,26,"public record or API, site terms apply"
 api.worldbank.org,23,"public record or API, site terms apply"
-github.com/telegraphprotocol/telegraph-docs,22,none stated
 www.freddiemac.com,20,"public record or API, site terms apply"
 stat.ripe.net,15,"public record or API, site terms apply"
 data-api.binance.vision,14,"public record or API, site terms apply"
+snowtrace.io,14,"public record or API, site terms apply"
 huggingface.co/datasets/NousResearch/hermes-function-calling-v1,5,apache-2.0
 www.ecfr.gov,5,"public record or API, site terms apply"
 www.myfico.com,4,"public record or API, site terms apply"
@@ -83,6 +86,7 @@ ethplorer.io,4,"public record or API, site terms apply"
 tranco-list.eu,4,"public record or API, site terms apply"
 www.usps.com,4,"public record or API, site terms apply"
 modis.ornl.gov,4,"public record or API, site terms apply"
+www.bing.com,4,"public record or API, site terms apply"
 internetdb.shodan.io,3,"public record or API, site terms apply"
 openphish.com,3,"public record or API, site terms apply"
 github.com/MetaMask/eth-phishing-detect,2,DBAD Public License 1.2
@@ -111,4 +115,7 @@ techhub.social,1,"public record or API, site terms apply"
 commons.wikimedia.org,1,"public record or API, site terms apply"
 check-host.net,1,"public record or API, site terms apply"
 nasstatus.faa.gov,1,"public record or API, site terms apply"
+optimism-rpc.publicnode.com,1,"public record or API, site terms apply"
+ethereum-rpc.publicnode.com,1,"public record or API, site terms apply"
+arbitrum-one-rpc.publicnode.com,1,"public record or API, site terms apply"
 www.federalreserve.gov,1,"public record or API, site terms apply"
