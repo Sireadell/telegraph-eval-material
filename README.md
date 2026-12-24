@@ -17,9 +17,10 @@ It reads every record from my wallet, recomputes the fingerprint of each batch a
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 34678 (inventory: 34645)
+Counting now: 34765 (inventory: 34645)
 Task types with a counting record: 131, with 10 or more: 125
 Claimed questions that count now: 20508 of 20508
+Questions asked through Telegraph's MCP server: 58 on 2 dates, 50 with a receipt. Agreed 21, partly 6, no 23, refused 8
 ```
 
 The counting number moves because Telegraph is still reading some of the questions.
@@ -119,7 +120,7 @@ An AI assistant did the reading, working for me, so it is not an independent rev
 
 ## 5. Use through Telegraph's MCP server
 
-On 2 dates an AI agent put 58 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 21 replies agreed with my reference, 6 partly did, 23 did not or gave nothing usable, and 8 were refused. `MCP.md` has the results, the costs and one full request and reply.
+On 2 dates an AI agent put 58 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 21 replies agreed with my reference, 6 partly did, 23 did not or gave nothing usable, and 8 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
 
 ## Known limits
 
@@ -144,5 +145,7 @@ On 2 dates an AI agent put 58 of my questions to the live network through telegr
 | `SOURCES.csv` | Each source, how many counting questions use it, and its licence |
 | `check.mjs` | The check above |
 | `MCP.md` | How an AI agent used my questions through Telegraph's MCP server |
+| `MCP_CALLS.csv` | Every one of those calls: time, task type, result, cost and receipt |
+| `MCP_TRANSCRIPTS.jsonl` | Full requests and replies for questions that are not in the pool |
 
 The batch numbers are mine. Telegraph does not issue any.

@@ -8,7 +8,7 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | Client | A small script of mine, pool-proof-client 1.0.0, on Node 22.23.2 |
 | Network | devnode.telegraphprotocol.com, test money |
 | Tools used | `tools/list`, `telegraph_account`, `telegraph_find_intents`, `telegraph_intent`, `telegraph_ask` |
-| Cost | About 0.01 USD in test money for each answered question, 0.41 USD in all by 24 December 2026 |
+| Cost | About 0.01 USD in test money for each answered question, 0.44 USD in all by 24 December 2026 |
 
 ## What came back
 
@@ -20,9 +20,13 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 
 On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each.
 
-## One full request and reply
+Every call is in `MCP_CALLS.csv`: the time, the task type, my reading of the reply, the cost, and the receipt and signal codes Telegraph returned. `node check.mjs` adds the calls up again. The refused calls have no receipt, because nothing was charged.
 
-This question is not in the pool, so I can show it.
+I also run a service on this network. It answered 9 of the 58 questions, and 1 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
+
+## Full requests and replies
+
+`MCP_TRANSCRIPTS.jsonl` has 4 exchanges with questions that are not in the pool, so I can show them. I checked each one at the official source: 3 replies were right and 1 was wrong. They are not in the table above. I asked a fifth question that day and left it out, because it turned out to be close to one in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
@@ -64,4 +68,5 @@ I looked the company up at GLEIF the same day. The LEI, the register number and 
 
 - 58 questions are too few to say how good any one service is.
 - The AI text detection references are the source dataset's own labels. I did not check them separately, and I leave that task type out of my claim.
+- The results in `MCP_CALLS.csv` are my own reading of each reply.
 - Pool questions, their answers and service names are left out because the questions are hidden test material.

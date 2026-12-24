@@ -45,6 +45,8 @@ console.log(`Counting now: ${since.filter(ok).length} (inventory: ${inventory.re
 console.log(`Task types with a counting record: ${per.filter((n) => n > 0).length}, with 10 or more: ${per.filter((n) => n >= 10).length}`);
 const good = new Set(Object.entries(live).flatMap(([t, r]) => r.filter(ok).map((x) => t + x.row_hash))), claimed = table("CLAIMED.csv");
 console.log(`Claimed questions that count now: ${claimed.filter((c) => good.has(c.task_type + c.record_fingerprint)).length} of ${claimed.length}`);
+const calls = table("MCP_CALLS.csv"), said = (k) => calls.filter((c) => c.result === k).length;
+console.log(`Questions asked through Telegraph's MCP server: ${calls.length} on ${new Set(calls.map((c) => c.date)).size} dates, ${calls.filter((c) => c.receipt_hash).length} with a receipt. Agreed ${said("agreed")}, partly ${said("partly")}, no ${said("no")}, refused ${said("refused")}`);
 if (wrong.length) console.log("Do not match:", wrong.join("; "));
 if (failed.length) console.log("No answer from Telegraph, run again:", failed.join(", "));
 process.exitCode = wrong.length || failed.length ? 1 : 0;
