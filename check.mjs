@@ -43,6 +43,8 @@ console.log(`Batches that match the live records: ${match} of ${checked}`);
 console.log(`Records sent since 17 December 2026: ${since.length}`);
 console.log(`Counting now: ${since.filter(ok).length} (inventory: ${inventory.reduce((s, r) => s + +r.counts, 0)})`);
 console.log(`Task types with a counting record: ${per.filter((n) => n > 0).length}, with 10 or more: ${per.filter((n) => n >= 10).length}`);
+const good = new Set(Object.entries(live).flatMap(([t, r]) => r.filter(ok).map((x) => t + x.row_hash))), claimed = table("CLAIMED.csv");
+console.log(`Claimed questions that count now: ${claimed.filter((c) => good.has(c.task_type + c.record_fingerprint)).length} of ${claimed.length}`);
 if (wrong.length) console.log("Do not match:", wrong.join("; "));
 if (failed.length) console.log("No answer from Telegraph, run again:", failed.join(", "));
 process.exitCode = wrong.length || failed.length ? 1 : 0;

@@ -1,8 +1,8 @@
 # Evaluation pool material from wallet 0xb3FB…2B53
 
-This is a list of the questions I sent to Telegraph's evaluation pool during Season II Part 2, with a command that checks it against Telegraph's own records.
+Test questions with reference answers that I sent to Telegraph's evaluation pool during Season II Part 2, and a command that checks this page against Telegraph's own records.
 
-On 24 December 2026, 31,257 of them counted, across 130 of the 136 task types.
+**I claim 20,508 questions across 111 task types.** On 24 December 2026, 34,645 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
 
 ## Check it yourself
 
@@ -12,93 +12,137 @@ You need Node 18 or newer. There is nothing to install and no key.
 node check.mjs
 ```
 
-It asks Telegraph for every record from my wallet, recomputes the fingerprint of each batch and compares. On 24 December it took under a minute and printed:
+It reads every record from my wallet, recomputes the fingerprint of each batch and looks up each claimed question. On 24 December 2026 it took under a minute and printed:
 
 ```
-Batches that match the live records: 738 of 738
-Records sent since 17 December 2026: 51535
-Counting now: 31257 (inventory: 31257)
-Task types with a counting record: 130, with 10 or more: 122
+Batches that match the live records: 896 of 896
+Records sent since 17 December 2026: 56867
+Counting now: 34678 (inventory: 34645)
+Task types with a counting record: 131, with 10 or more: 125
+Claimed questions that count now: 20508 of 20508
 ```
 
-The counting number moves because Telegraph is still reading some of the questions. If I send more later, the totals go up and the batches listed here still match.
+The counting number moves because Telegraph is still reading some of the questions.
 
-## Where the 51,535 records stand
+## 1. Valid measurements, quality discrimination and baselines
 
-| State | Records |
+### What I left out of the claim
+
+| Reason | Counting questions left out |
 |---|---|
-| Count (admitted or eligible) | 31,257 |
-| Waiting for Telegraph's check or a pool limit | 8,782 |
-| Held for a person to review | 8,375 |
-| Rejected | 3,106 |
-| Replaced by a newer record | 15 |
+| Same wording as three others with only names or figures changed | 8,697 |
+| Source terms do not clearly allow this use | 2,370 |
+| The answer is a label nobody could work out from the question | 2,168 |
+| Asks for the latest or current value without a date | 710 |
+| The better reply is a matter of taste | 70 |
+| Book review filed under the book's title, or the answer is "unknown" | 7 |
 
-The rejections were 1,854 questions off the subject, 772 answers under the minimum length, 460 too close to a question already in the pool and 20 data sources Telegraph could not read.
+Some questions fail more than one rule. None was left out or kept because of a baseline score.
 
-I also sent 8,086 records in November. They are not in any number here, because Part 2 started on 17 December.
+To test the rules, I drew random samples of 100 from the questions that passed them. An AI assistant working for me read each one. The first sample had about 8 bad questions, so I tightened the rules. The next two had 4 bad questions each, and I tightened the rules again after each one. I have not drawn a new sample since the last change.
 
-## Where the questions come from
+### Can a simple trick guess the better answer?
 
-| Kind | Counting records |
-|---|---|
-| Public datasets | 15,604 |
-| Public records and live APIs | 10,515 |
-| Sample data written for the question, marked synthetic | 4,965 |
-| Datasets of human conversations | 58 |
-| Live data sources for prices, rates and temperatures | 115 |
+A score of 50% means the trick does not help.
 
-`SOURCES.csv` names all of them with the licence each one states. The biggest are NFL game records (1,689), the Open-Meteo weather archive (1,687), the GLEIF company register (1,499) and US government purchase orders (1,389).
+| Set | Questions | More words shared with the reference | Longer answer | Learned from the answers alone |
+|---|---|---|---|---|
+| All counting | 34,530 | 88.2% | 53.6% | 56.0% |
+| Claimed | 20,508 | 88.0% | 53.2% | 52.7% |
+| Harder set | 2,589 | 50.7% | 50.6% | 52.3% |
 
-## How the answers were checked
+Word matching does well on most of my questions, because the better answer often repeats the reference. That is the biggest weakness of the whole set, so I built a harder one. In the harder set, about half of the right answers use different words from the reference, and the matching wrong answers borrow its words.
 
-| Check | Result |
-|---|---|
-| Questions matched by fingerprint to the file they were sent from | 51,386 of 51,535. The other 149 are live price, rate, certificate and temperature questions |
-| Company, paper and purchase order answers looked up again at the source | 100 of 100 match |
-| SEC filing answers looked up again | 22 match, 3 could not be read by the checker |
-| NFL answers compared with nflverse-data, 22 December | 1,112 of 1,112 match |
-| Code answers run against their tests | 103 pass, 3 skipped |
-| 400 questions built on 22 December, answers recomputed by a second program | 400 match |
-| 5,255 questions sent on 23 December, answers worked out again by separate checking code from the source file or the figures in the question | 5,255 match |
-| 1,456 more questions sent on 24 December, checked the same way (football results, driving routes, hotels, satellite images, service levels, fares, returns, trade routes, data centers, general knowledge) | 1,456 match |
-| 1,353 weather forecast questions sent later on 24 December, checked the same way against the weather archive | 1,353 match |
-| Random questions read one by one, 155 on 21 December and 91 on 22 December | 4 wrong of 246, about 14 more debatable or missing a date |
+`BASELINES.csv` has these scores for each task type, including the ones that do badly. `baseline.py` is the script. It runs on any file of questions in the pool's format.
 
-An AI assistant did the reading, working for me, so it is not an independent review.
+### Can the questions tell a strong AI from a weak one?
 
-## Can the questions tell a strong AI from a weak one?
-
-I gave a stronger and a weaker AI model the same questions with the answer labels hidden.
+I gave a stronger and a weaker AI model the same questions with the labels hidden.
 
 | Test | Stronger | Weaker |
 |---|---|---|
-| 240 questions from 80 task types, pick the better answer | 212 (88%) | 197 (82%) |
-| The same test without the 56 the stronger model said it guessed | 175 of 184 | 165 of 184 |
-| 300 newer questions from 15 thin task types | 300 | 297 |
+| 240 questions from 80 task types | 212 (88%) | 197 (82%) |
+| 300 questions from 15 thin task types | 300 | 297 |
+| 140 early harder questions, reference shown | 140 | 140 |
+| 120 early harder worked cases, reference hidden | 120 | 118 |
 
-The first set separates them a little. The newer set does not. It fills gaps in coverage, and it is easy.
+The first set separates them a little. The others do not. The harder set defeats word matching, but it does not separate two capable AI models.
+
+## 2. Integrity
+
+- Each claimed question is in `CLAIMED.csv` with its record fingerprint and source.
+- Sample data is marked synthetic. It makes up 4,738 of the claimed questions.
+- In the harder set, picking by word overlap or by length does no better than a coin toss overall. The exceptions are under known limits.
+- The questions and answers are not published here, because Telegraph uses them as hidden test material.
+
+| State on 24 December 2026 | Records |
+|---|---|
+| Count (admitted or eligible) | 34,645 |
+| Waiting for Telegraph's check or a pool limit | 8,161 |
+| Held for a person to review | 10,474 |
+| Rejected | 3,572 |
+| Replaced by a newer record | 15 |
+| Sent since 17 December 2026 | 56,867 |
+
+The rejections were 2,233 questions off the subject, 772 answers under the minimum length, 460 too close to a question already in the pool, 87 answers in the wrong form and 20 sources Telegraph could not read. I also sent 8,086 records in November. They are not in any number here.
+
+## 3. Repeatability
+
+| Check | Result |
+|---|---|
+| Questions matched by fingerprint to the file they were sent from | 56,718 of 56,867. The other 149 are live price, rate, certificate and temperature questions |
+| Answers worked out again by separate checking code, sent 23 and 24 December | 8,064 of 8,064 match |
+| Harder questions worked out again by separate checking code before sending | 5,282 checked. One was wrong and was removed |
+| CVE scores worked out again from the published CVSS formula | 72 of 72 match |
+| NFL answers compared with a second data file | 1,112 of 1,112 match |
+| Company, paper and purchase order answers looked up again at the source | 100 of 100 match |
+| Code answers run against their tests | 103 pass, 3 skipped |
+| Random questions read one by one on 21 and 22 December | 4 wrong of 246, about 14 more debatable or missing a date |
+
+An AI assistant did the reading, working for me, so it is not an independent review.
+
+## 4. Coverage and improvement
+
+- 131 of 136 task types have a counting question, and 125 have ten or more. In the claimed set it is 111 types, and 102 have ten or more.
+- The harder set has 2,589 counting questions over 33 task types. 2,172 of them, over 29 types, are in the claim.
+- Word matching is right 88.2% of the time across everything and 50.7% in the harder set.
+
+| Kind of source | Counting questions |
+|---|---|
+| Public datasets | 15,656 |
+| Public records and live APIs | 13,320 |
+| Sample data written for the question, marked synthetic | 5,484 |
+| Datasets of human conversations | 70 |
+| Live data sources for prices, rates and temperatures | 115 |
+
+`SOURCES.csv` names all 141 sources with the licence each one states. The biggest are the Open-Meteo weather archive, the GLEIF company register, US government purchase orders and SEC filings.
+
+## 5. Use through Telegraph's MCP server
+
+On 2 dates an AI agent put 58 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 21 replies agreed with my reference, 6 partly did, 23 did not or gave nothing usable, and 8 were refused. `MCP.md` has the results, the costs and one full request and reply.
 
 ## Known limits
 
-- 2,083 counting questions come from sources whose terms do not clearly allow this use: XSum (732), MRPC (435), DefiLlama (348), Inspec (263), Bitstamp (185) and football-data.co.uk (120). They are in the inventory, and I leave them out of my claim. That leaves 29,174.
-- Some other datasets state no licence or list it as unknown. `SOURCES.csv` marks each one.
-- On 24 December I tested the 113 task types that were large enough. In 10 of them a simple word or length trick picks the better answer more often than it should. Those 10 hold 4,517 counting questions. The largest are IP reputation (807), smart contract audits (710) and purchase orders (628). I also sent questions where the opposite answer is right. Some of those passed the check but do not count yet, because one wallet can hold at most half of a task type.
-- 990 of the sample data questions, written on 23 and 24 December, were mostly only reread by the AI assistant that wrote them. The arithmetic in some was computed by code.
-- Many of the newer questions share a pattern: the same kind of situation with other names and figures. Where the case is invented, it is marked synthetic.
-- In the weather verification questions the observed readings are real archive data, but the forecast being judged is a test case I wrote. Only the reference answer says so.
-- 672 SEC filing questions ask for the latest filing without giving a date, so their answers can go out of date.
+- In 10 task types a simple word or length trick picks the better answer more often than it should. They hold 4,581 counting questions. The largest are IP reputation, smart contract audits and purchase orders.
+- In the harder set, the DNS and CVE questions are weak: a program that sees only the answers can guess about 87% and 68% of them. Several types in the harder set have fewer than 20 counting questions, so their own scores say little.
+- The harder set does not separate two capable AI models.
+- 2,370 counting questions come from sources whose terms are not clear: XSum, MRPC, DefiLlama, football-data.co.uk, Inspec and Bitstamp. Some other datasets state no licence or list it as unknown, and `SOURCES.csv` marks each one.
+- In the weather verification questions the readings are real archive data, but the forecast being judged is a test case I wrote. Only the reference answer says so in the earlier ones.
 - Most of the fact checks use VitaminC, which edits its evidence on purpose. Those verdicts hold only for the source text given.
-- 41 driving time questions compare with OpenStreetMap routing times without saying so. Those times can run slower than other map services.
-- 8 task types have 1 to 9 counting questions. Six have none, and all six need real photos or video.
+- 990 sample data questions written on 23 and 24 December were mostly only reread, not worked out again by separate code.
+- Five task types have no counting question. All five need real photos, faces or video. Six more have fewer than ten.
 
 ## Files
 
 | File | What is in it |
 |---|---|
+| `CLAIMED.csv` | Each claimed question: task type, record fingerprint, source, and whether it is in the harder set |
+| `BASELINES.csv` | Baseline scores for each task type |
+| `baseline.py` | The script behind those scores |
 | `INVENTORY.csv` | Each task type with its counts by state and kind of source |
 | `BATCHES.csv` | Each batch with its time, size and SHA-256 fingerprint |
 | `SOURCES.csv` | Each source, how many counting questions use it, and its licence |
 | `check.mjs` | The check above |
-| `MCP.md` | How an AI agent used my questions through Telegraph's MCP server, and what came back |
+| `MCP.md` | How an AI agent used my questions through Telegraph's MCP server |
 
-The questions and answers are left out because Telegraph uses them as hidden test material. The batch numbers are mine. Telegraph does not issue any.
+The batch numbers are mine. Telegraph does not issue any.
