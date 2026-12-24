@@ -8,7 +8,7 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | Client | A small script of mine, pool-proof-client 1.0.0, on Node 22.23.2 |
 | Network | devnode.telegraphprotocol.com, test money |
 | Tools used | `tools/list`, `telegraph_account`, `telegraph_find_intents`, `telegraph_intent`, `telegraph_ask` |
-| Cost | About 0.01 USD in test money for each answered question, 0.44 USD in all by 24 December 2026 |
+| Cost | About 0.01 USD in test money for each answered question, 0.49 USD in all by 24 December 2026 |
 
 ## What came back
 
@@ -26,7 +26,7 @@ I also run a service on this network. It answered 9 of the 58 questions, and 1 o
 
 ## Full requests and replies
 
-`MCP_TRANSCRIPTS.jsonl` has 4 exchanges with questions that are not in the pool, so I can show them. I checked each one at the official source: 3 replies were right and 1 was wrong. They are not in the table above. I asked a fifth question that day and left it out, because it turned out to be close to one in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
+`MCP_TRANSCRIPTS.jsonl` has 9 exchanges with questions that are not in the pool, so I can show them. 3 replies were right, 4 were wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I asked one more question that day and left it out, because it turned out to be close to one in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
@@ -59,6 +59,8 @@ I looked the company up at GLEIF the same day. The LEI, the register number and 
 
 ## What I learned
 
+- **A question about Base can come back with an answer about another chain.** `ONCHAIN_METRIC_VERIFY_GENERAL` lists three chains: Ethereum, Polygon and Arbitrum. I asked three new questions about Base. Two replies were for Arbitrum and one was for Ethereum, and none had a warning. When I sent the chain separately as `base`, the network gave no answer, which is safer. All five exchanges are in `MCP_TRANSCRIPTS.jsonl`. I claim no Base or Optimism questions for this task type.
+- My reading goes by the main answer in the reply. In at least one case the right value was only in the detail below it, and I counted that as no.
 - Fewer than half of the live replies agreed with my reference, so these questions are not all easy for the network.
 - In one run both filing dates were right, but the same replies said the number of filings was 0. I counted those two as partly right.
 - One of my references was wrong: a source dataset labels a country as an organisation. That is my mistake, not the network's.

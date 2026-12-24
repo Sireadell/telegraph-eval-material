@@ -17,7 +17,7 @@ It reads every record from my wallet, recomputes the fingerprint of each batch a
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 34765 (inventory: 34645)
+Counting now: 34830 (inventory: 34645)
 Task types with a counting record: 131, with 10 or more: 125
 Claimed questions that count now: 20508 of 20508
 Questions asked through Telegraph's MCP server: 58 on 2 dates, 50 with a receipt. Agreed 21, partly 6, no 23, refused 8
