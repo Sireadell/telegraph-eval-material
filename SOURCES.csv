@@ -1,5 +1,6 @@
 source,questions_that_count,licence
-written by us,4008,own work
+written by us,4020,own work
+open-meteo.com,1687,CC BY 4.0
 search.gleif.org,1499,CC0 1.0
 www.usaspending.gov,1389,US government work
 nvd.nist.gov,1136,US government work
@@ -8,7 +9,6 @@ www.sec.gov,1037,US government work
 huggingface.co/datasets/tals/vitaminc,939,cc-by-sa-3.0
 github.com/Neo23x0/signature-base,918,Detection Rule License 1.1
 huggingface.co/datasets/google-research-datasets/nq_open,800,cc-by-sa-3.0
-open-meteo.com,799,CC BY 4.0
 sanctionslist.ofac.treas.gov,746,US government work
 huggingface.co/datasets/mandarjoshi/trivia_qa,743,listed as unknown
 huggingface.co/datasets/google-research-datasets/paws,735,"own terms, see dataset page"
@@ -40,7 +40,7 @@ data.worldbank.org,231,CC BY 4.0
 ftp.apnic.net,212,"public record or API, site terms apply"
 basescan.org,201,"public record or API, site terms apply"
 www.bitstamp.net,185,"public record or API, site terms apply"
-arbiscan.io,169,"public record or API, site terms apply"
+arbiscan.io,172,"public record or API, site terms apply"
 bscscan.com,163,"public record or API, site terms apply"
 www.wikidata.org,158,CC0 1.0
 optimistic.etherscan.io,157,"public record or API, site terms apply"
@@ -68,21 +68,22 @@ pe.usps.com,71,"public record or API, site terms apply"
 gnosisscan.io,62,"public record or API, site terms apply"
 docs.chainalysis.com,60,"public record or API, site terms apply"
 docs.pytest.org,59,"public record or API, site terms apply"
+huggingface.co/datasets/OpenAssistant/oasst2,58,apache-2.0
 sre.google,55,"public record or API, site terms apply"
 api.github.com,50,"public record or API, site terms apply"
 github.com/telegraphprotocol/telegraph-docs,39,none stated
 developers.google.com,37,"public record or API, site terms apply"
 data.elexon.co.uk,36,"public record or API, site terms apply"
-huggingface.co/datasets/OpenAssistant/oasst2,31,apache-2.0
+stat.ripe.net,33,"public record or API, site terms apply"
 meri.digitraffic.fi,26,"public record or API, site terms apply"
 www.freddiemac.com,20,"public record or API, site terms apply"
-stat.ripe.net,15,"public record or API, site terms apply"
 data-api.binance.vision,14,"public record or API, site terms apply"
 snowtrace.io,14,"public record or API, site terms apply"
+www.myfico.com,11,"public record or API, site terms apply"
+www.experian.com,11,"public record or API, site terms apply"
+github.com/MetaMask/eth-phishing-detect,11,DBAD Public License 1.2
+www.ecfr.gov,8,"public record or API, site terms apply"
 huggingface.co/datasets/NousResearch/hermes-function-calling-v1,5,apache-2.0
-www.ecfr.gov,5,"public record or API, site terms apply"
-www.myfico.com,4,"public record or API, site terms apply"
-www.experian.com,4,"public record or API, site terms apply"
 world.openfoodfacts.org,4,"public record or API, site terms apply"
 ethplorer.io,4,"public record or API, site terms apply"
 tranco-list.eu,4,"public record or API, site terms apply"
@@ -92,7 +93,6 @@ www.bing.com,4,"public record or API, site terms apply"
 internetdb.shodan.io,3,"public record or API, site terms apply"
 openphish.com,3,"public record or API, site terms apply"
 www.federalregister.gov,3,US government work
-github.com/MetaMask/eth-phishing-detect,2,DBAD Public License 1.2
 stevemadden.com,2,"public record or API, site terms apply"
 allbirds.com,2,"public record or API, site terms apply"
 untuckit.com,2,"public record or API, site terms apply"
