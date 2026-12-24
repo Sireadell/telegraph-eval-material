@@ -181,6 +181,7 @@ On 2 dates an AI agent put 58 of my questions to the live network through telegr
 | `BATCHES.csv` | Each batch with its time, size and SHA-256 fingerprint |
 | `SOURCES.csv` | Each source, how many counting questions use it, and its licence |
 | `MISSIONS.csv` | The 18 missions with their task types and claimed questions |
+| `demo.mp4` | A video of 3 minutes 20 seconds that walks through the claim, the checks, the live calls and what is still weak |
 | `check.mjs` | The check above |
 | `MCP.md` | How an AI agent used my questions through Telegraph's MCP server |
 | `MCP_CALLS.csv` | Every one of those calls: time, task type, result, cost and receipt |
