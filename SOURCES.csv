@@ -1,22 +1,25 @@
 source,questions_that_count,licence
-written by us,2707,own work
+written by us,4008,own work
 search.gleif.org,1499,CC0 1.0
 www.usaspending.gov,1389,US government work
+nvd.nist.gov,1136,US government work
 github.com/nflverse/nfldata,1123,none stated
 www.sec.gov,1037,US government work
 huggingface.co/datasets/tals/vitaminc,939,cc-by-sa-3.0
 github.com/Neo23x0/signature-base,918,Detection Rule License 1.1
 huggingface.co/datasets/google-research-datasets/nq_open,800,cc-by-sa-3.0
+open-meteo.com,799,CC BY 4.0
+sanctionslist.ofac.treas.gov,746,US government work
 huggingface.co/datasets/mandarjoshi/trivia_qa,743,listed as unknown
 huggingface.co/datasets/google-research-datasets/paws,735,"own terms, see dataset page"
 huggingface.co/datasets/EdinburghNLP/xsum,732,listed as unknown
 github.com/stamparm/ipsum,716,Unlicense
-sanctionslist.ofac.treas.gov,711,US government work
 huggingface.co/datasets/msc-smart-contract-auditing/audits-with-reasons,693,mit
-open-meteo.com,615,CC BY 4.0
 doi.org,573,"public record or API, site terms apply"
 github.com/nflverse/nflverse-data,566,CC-BY-4.0
 huggingface.co/datasets/hotpotqa/hotpot_qa,545,cc-by-sa-4.0
+github.com/martj42/international_results,538,CC0 1.0
+api.worldbank.org,436,CC BY 4.0
 huggingface.co/datasets/SetFit/mrpc,435,none stated
 blockstream.info,433,"public record or API, site terms apply"
 api.weather.gov,411,US government work
@@ -26,10 +29,10 @@ github.com/venelinkochev/bin-list-data,379,CC-BY-4.0
 huggingface.co/datasets/DFKI-SLT/few-nerd,356,cc-by-sa-4.0
 huggingface.co/datasets/aadityaubhat/GPT-wiki-intro,322,"Creative Commons, version not stated"
 etherscan.io,306,"public record or API, site terms apply"
+router.project-osrm.org,284,ODbL 1.0 (OpenStreetMap data)
 huggingface.co/datasets/heegyu/news-category-dataset,276,cc-by-4.0
 huggingface.co/datasets/Jinyan1/COLING_2025_MGT_en,269,none stated
 huggingface.co/datasets/midas/inspec,263,none stated
-nvd.nist.gov,251,US government work
 polygonscan.com,245,"public record or API, site terms apply"
 dns.google,238,"public record or API, site terms apply"
 huggingface.co/datasets/copenlu/fever_gold_evidence,237,"cc-by-sa-3.0,gpl-3.0"
@@ -39,9 +42,9 @@ basescan.org,201,"public record or API, site terms apply"
 www.bitstamp.net,185,"public record or API, site terms apply"
 arbiscan.io,169,"public record or API, site terms apply"
 bscscan.com,163,"public record or API, site terms apply"
+www.wikidata.org,158,CC0 1.0
 optimistic.etherscan.io,157,"public record or API, site terms apply"
 defillama.com,155,"public record or API, site terms apply"
-router.project-osrm.org,136,"public record or API, site terms apply"
 bmrs.elexon.co.uk,134,"public record or API, site terms apply"
 www.atticusprojectai.org,120,"public record or API, site terms apply"
 huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset,120,cdla-sharing-1.0
@@ -49,13 +52,13 @@ www.football-data.co.uk,120,"public record or API, site terms apply"
 rajpurkar.github.io,120,"public record or API, site terms apply"
 huggingface.co/datasets/cardiffnlp/tweet_eval,120,listed as unknown
 github.com/google-research/google-research,106,Apache-2.0
+earth-search.aws.element84.com,102,Copernicus Sentinel data legal notice
 huggingface.co/datasets/OxAISH-AL-LLM/wiki_toxic,100,cc0-1.0
 huggingface.co/datasets/Helsinki-NLP/opus-100,100,listed as unknown
 huggingface.co/datasets/openai/gsm8k,100,mit
 api.mainnet-beta.solana.com,100,"public record or API, site terms apply"
 yields.llama.fi,98,"public record or API, site terms apply"
 api.llama.fi,95,"public record or API, site terms apply"
-earth-search.aws.element84.com,91,"public record or API, site terms apply"
 huggingface.co/datasets/naver-clova-ix/cord-v2,90,cc-by-4.0
 osv.dev,89,"public record or API, site terms apply"
 archive.org,84,"public record or API, site terms apply"
@@ -72,7 +75,6 @@ developers.google.com,37,"public record or API, site terms apply"
 data.elexon.co.uk,36,"public record or API, site terms apply"
 huggingface.co/datasets/OpenAssistant/oasst2,31,apache-2.0
 meri.digitraffic.fi,26,"public record or API, site terms apply"
-api.worldbank.org,23,"public record or API, site terms apply"
 www.freddiemac.com,20,"public record or API, site terms apply"
 stat.ripe.net,15,"public record or API, site terms apply"
 data-api.binance.vision,14,"public record or API, site terms apply"
@@ -89,6 +91,7 @@ modis.ornl.gov,4,"public record or API, site terms apply"
 www.bing.com,4,"public record or API, site terms apply"
 internetdb.shodan.io,3,"public record or API, site terms apply"
 openphish.com,3,"public record or API, site terms apply"
+www.federalregister.gov,3,US government work
 github.com/MetaMask/eth-phishing-detect,2,DBAD Public License 1.2
 stevemadden.com,2,"public record or API, site terms apply"
 allbirds.com,2,"public record or API, site terms apply"
@@ -97,11 +100,11 @@ mstdn.social,2,"public record or API, site terms apply"
 mastodon.social,2,"public record or API, site terms apply"
 www.openslr.org,2,"public record or API, site terms apply"
 en.wikipedia.org,2,"public record or API, site terms apply"
-api.open-meteo.com,2,"public record or API, site terms apply"
+api.open-meteo.com,2,CC BY 4.0
 prices.openfoodfacts.org,2,"public record or API, site terms apply"
 mempool.space,1,"public record or API, site terms apply"
 taylorstitch.com,1,"public record or API, site terms apply"
-fiscaldata.treasury.gov,1,"public record or API, site terms apply"
+fiscaldata.treasury.gov,1,US government work
 www.meganoticias.mx,1,"public record or API, site terms apply"
 www.theglobeandmail.com,1,"public record or API, site terms apply"
 www.theregister.com,1,"public record or API, site terms apply"
