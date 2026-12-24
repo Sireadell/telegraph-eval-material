@@ -17,13 +17,23 @@ It reads every record from my wallet, recomputes the fingerprint of each batch a
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 34830 (inventory: 34645)
+Counting now: 34841 (inventory: 34645)
 Task types with a counting record: 131, with 10 or more: 125
 Claimed questions that count now: 20508 of 20508
 Questions asked through Telegraph's MCP server: 58 on 2 dates, 50 with a receipt. Agreed 21, partly 6, no 23, refused 8
 ```
 
 The counting number moves because Telegraph is still reading some of the questions.
+
+## Where to find each judging point
+
+| Judging point | Look here | File to open |
+|---|---|---|
+| Valid measurements, quality discrimination, baseline | Section 1 | `BASELINES.csv`, `baseline.py` |
+| Integrity | Section 2 | `CLAIMED.csv`, `BATCHES.csv` |
+| Repeatability and protocol compatibility | Sections 3 and 5 | `check.mjs`, `MCP_CALLS.csv` |
+| Useful coverage and improvement | Section 4 and the missions table | `INVENTORY.csv`, `MISSIONS.csv` |
+| Documentation and integration | This page and `MCP.md` | `MCP_TRANSCRIPTS.jsonl` |
 
 ## 1. Valid measurements, quality discrimination and baselines
 
@@ -118,6 +128,33 @@ An AI assistant did the reading, working for me, so it is not an independent rev
 
 `SOURCES.csv` names all 141 sources with the licence each one states. The biggest are the Open-Meteo weather archive, the GLEIF company register, US government purchase orders and SEC filings.
 
+## Missions these questions serve
+
+Each of Telegraph's 18 mission briefs names the task types it needs. I matched my claimed questions to those lists. 14,408 of them, over 69 task types, belong to at least one mission, and every mission has some. The other 6,100, over 42 task types, are in no mission list. A question can serve more than one mission, so the rows below add up to more than the claim.
+
+| Mission | Task types | Claimed questions | In the harder set |
+|---|---|---|---|
+| [1 Exchange](https://github.com/telegraphprotocol/bounties/issues/189) | 10 | 1,271 | 241 |
+| [2 Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) | 12 | 2,207 | 465 |
+| [3 Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) | 10 | 4,482 | 637 |
+| [4 Legal](https://github.com/telegraphprotocol/bounties/issues/192) | 11 | 4,960 | 451 |
+| [5 Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) | 9 | 3,849 | 561 |
+| [6 Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) | 11 | 1,879 | 627 |
+| [7 Consumer Platform](https://github.com/telegraphprotocol/bounties/issues/195) | 11 | 2,614 | 0 |
+| [8 Commodities](https://github.com/telegraphprotocol/bounties/issues/196) | 9 | 3,794 | 567 |
+| [9 Personal Agent](https://github.com/telegraphprotocol/bounties/issues/197) | 9 | 2,028 | 2 |
+| [10 Model Economy](https://github.com/telegraphprotocol/bounties/issues/198) | 11 | 3,006 | 28 |
+| [11 Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) | 9 | 2,478 | 570 |
+| [12 Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) | 13 | 4,048 | 677 |
+| [13 Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) | 10 | 3,516 | 441 |
+| [14 Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) | 7 | 1,051 | 76 |
+| [15 Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) | 10 | 836 | 24 |
+| [16 Business & Commerce](https://github.com/telegraphprotocol/bounties/issues/266) | 23 | 6,376 | 575 |
+| [17 Healthcare & Life Sciences](https://github.com/telegraphprotocol/bounties/issues/267) | 7 | 4,171 | 155 |
+| [18 Science & Engineering](https://github.com/telegraphprotocol/bounties/issues/268) | 14 | 4,995 | 317 |
+
+Mission 7 has no harder questions yet. `MISSIONS.csv` lists the task types behind each row.
+
 ## 5. Use through Telegraph's MCP server
 
 On 2 dates an AI agent put 58 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 21 replies agreed with my reference, 6 partly did, 23 did not or gave nothing usable, and 8 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
@@ -143,6 +180,7 @@ On 2 dates an AI agent put 58 of my questions to the live network through telegr
 | `INVENTORY.csv` | Each task type with its counts by state and kind of source |
 | `BATCHES.csv` | Each batch with its time, size and SHA-256 fingerprint |
 | `SOURCES.csv` | Each source, how many counting questions use it, and its licence |
+| `MISSIONS.csv` | The 18 missions with their task types and claimed questions |
 | `check.mjs` | The check above |
 | `MCP.md` | How an AI agent used my questions through Telegraph's MCP server |
 | `MCP_CALLS.csv` | Every one of those calls: time, task type, result, cost and receipt |
