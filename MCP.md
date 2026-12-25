@@ -8,7 +8,7 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | Client | A small script of mine, pool-proof-client 1.0.0, on Node 22.23.2 |
 | Network | devnode.telegraphprotocol.com, test money |
 | Tools used | `tools/list`, `telegraph_account`, `telegraph_find_intents`, `telegraph_intent`, `telegraph_ask` |
-| Cost | About 0.01 USD in test money for each answered question, 0.49 USD in all by 24 December 2026 |
+| Cost | About 0.01 USD in test money for each answered question, 0.58 USD in all by 25 December 2026 |
 
 ## What came back
 
@@ -16,17 +16,18 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 |---|---|---|---|---|---|
 | 21 December 2026 | 28 | 10 | 4 | 13 | 1 |
 | 24 December 2026 | 30 | 11 | 2 | 10 | 7 |
-| Total | 58 | 21 | 6 | 23 | 8 |
+| 25 December 2026 | 13 | 6 | 2 | 3 | 2 |
+| Total | 71 | 27 | 8 | 26 | 10 |
 
-On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each.
+On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each, and on 25 December it picked 13 the same way.
 
 Every call is in `MCP_CALLS.csv`: the time, the task type, my reading of the reply, the cost, and the receipt and signal codes Telegraph returned. `node check.mjs` adds the calls up again. The refused calls have no receipt, because nothing was charged.
 
-I also run a service on this network. It answered 9 of the 58 questions, and 1 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
+I also run a service on this network. It answered 10 of the 71 questions, and 2 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
 
 ## Full requests and replies
 
-`MCP_TRANSCRIPTS.jsonl` has 9 exchanges with questions that are not in the pool, so I can show them. 3 replies were right, 4 were wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I asked one more question that day and left it out, because it turned out to be close to one in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
+`MCP_TRANSCRIPTS.jsonl` has 11 exchanges with questions that are not in the pool, so I can show them. 3 replies were right, 2 partly, 4 wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
@@ -59,6 +60,7 @@ I looked the company up at GLEIF the same day. The LEI, the register number and 
 
 ## What I learned
 
+- A return-policy reply can say "ineligible" for a return that is inside the time limit. I saw it on a made-up shop: 12 days used of 14. The main answer gave the right window but no yes or no.
 - **A question about Base can come back with an answer about another chain.** `ONCHAIN_METRIC_VERIFY_GENERAL` lists three chains: Ethereum, Polygon and Arbitrum. I asked three new questions about Base. Two replies were for Arbitrum and one was for Ethereum, and none had a warning. When I sent the chain separately as `base`, the network gave no answer, which is safer. All five exchanges are in `MCP_TRANSCRIPTS.jsonl`. I claim no Base or Optimism questions for this task type.
 - My reading goes by the main answer in the reply. In at least one case the right value was only in the detail below it, and I counted that as no.
 - Fewer than half of the live replies agreed with my reference, so these questions are not all easy for the network.

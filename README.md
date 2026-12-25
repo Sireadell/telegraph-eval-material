@@ -2,7 +2,7 @@
 
 Test questions with reference answers that I sent to Telegraph's evaluation pool during Season II Part 2, and a command that checks this page against Telegraph's own records.
 
-**I claim 20,508 questions across 111 task types.** On 24 December 2026, 34,645 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
+**I claim 20,508 questions across 111 task types.** On 25 December 2026, 34,645 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
 
 ## Check it yourself
 
@@ -12,15 +12,15 @@ You need Node 18 or newer. There is nothing to install and no key.
 node check.mjs
 ```
 
-It reads every record from my wallet, recomputes the fingerprint of each batch and looks up each claimed question. On 24 December 2026 it took under a minute and printed:
+It reads every record from my wallet, recomputes the fingerprint of each batch and looks up each claimed question. On 25 December 2026 it took under a minute and printed:
 
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 34841 (inventory: 34645)
+Counting now: 35542 (inventory: 34645)
 Task types with a counting record: 131, with 10 or more: 125
 Claimed questions that count now: 20508 of 20508
-Questions asked through Telegraph's MCP server: 58 on 2 dates, 50 with a receipt. Agreed 21, partly 6, no 23, refused 8
+Questions asked through Telegraph's MCP server: 71 on 3 dates, 61 with a receipt. Agreed 27, partly 8, no 26, refused 10
 ```
 
 The counting number moves because Telegraph is still reading some of the questions.
@@ -86,7 +86,7 @@ The first set separates them a little. The others do not. The harder set defeats
 - In the harder set, picking by word overlap or by length does no better than a coin toss overall. The exceptions are under known limits.
 - The questions and answers are not published here, because Telegraph uses them as hidden test material.
 
-| State on 24 December 2026 | Records |
+| State on 25 December 2026 | Records |
 |---|---|
 | Count (admitted or eligible) | 34,645 |
 | Waiting for Telegraph's check or a pool limit | 8,161 |
@@ -157,7 +157,7 @@ Mission 7 has no harder questions yet. `MISSIONS.csv` lists the task types behin
 
 ## 5. Use through Telegraph's MCP server
 
-On 2 dates an AI agent put 58 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 21 replies agreed with my reference, 6 partly did, 23 did not or gave nothing usable, and 8 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
+On 3 dates an AI agent put 71 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 27 replies agreed with my reference, 8 partly did, 26 did not or gave nothing usable, and 10 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
 
 ## Known limits
 
