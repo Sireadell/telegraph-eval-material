@@ -2,7 +2,7 @@
 
 Test questions with reference answers that I sent to Telegraph's evaluation pool during Season II Part 2, and a command that checks this page against Telegraph's own records.
 
-**I claim 20,508 questions across 111 task types.** On 25 December 2026, 34,645 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
+**I claim 20,901 questions across 111 task types.** On 25 December 2026, 35,542 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
 
 ## Check it yourself
 
@@ -17,9 +17,9 @@ It reads every record from my wallet, recomputes the fingerprint of each batch a
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 35542 (inventory: 34645)
+Counting now: 35542 (inventory: 35542)
 Task types with a counting record: 131, with 10 or more: 125
-Claimed questions that count now: 20508 of 20508
+Claimed questions that count now: 20901 of 20901
 Questions asked through Telegraph's MCP server: 71 on 3 dates, 61 with a receipt. Agreed 27, partly 8, no 26, refused 10
 ```
 
@@ -41,9 +41,9 @@ The counting number moves because Telegraph is still reading some of the questio
 
 | Reason | Counting questions left out |
 |---|---|
-| Same wording as three others with only names or figures changed | 8,697 |
-| Source terms do not clearly allow this use | 2,370 |
-| The answer is a label nobody could work out from the question | 2,168 |
+| Same wording as three others with only names or figures changed | 8,986 |
+| Source terms do not clearly allow this use | 2,394 |
+| The answer is a label nobody could work out from the question | 2,359 |
 | Asks for the latest or current value without a date | 710 |
 | The better reply is a matter of taste | 70 |
 | Book review filed under the book's title, or the answer is "unknown" | 7 |
@@ -58,9 +58,9 @@ A score of 50% means the trick does not help.
 
 | Set | Questions | More words shared with the reference | Longer answer | Learned from the answers alone |
 |---|---|---|---|---|
-| All counting | 34,530 | 88.2% | 53.6% | 56.0% |
-| Claimed | 20,508 | 88.0% | 53.2% | 52.7% |
-| Harder set | 2,589 | 50.7% | 50.6% | 52.3% |
+| All counting | 35,427 | 88.1% | 53.1% | 55.9% |
+| Claimed | 20,901 | 88.1% | 52.8% | 65.0% |
+| Harder set | 2,591 | 50.7% | 50.6% | 51.6% |
 
 Word matching does well on most of my questions, because the better answer often repeats the reference. That is the biggest weakness of the whole set, so I built a harder one. In the harder set, about half of the right answers use different words from the reference, and the matching wrong answers borrow its words.
 
@@ -82,20 +82,20 @@ The first set separates them a little. The others do not. The harder set defeats
 ## 2. Integrity
 
 - Each claimed question is in `CLAIMED.csv` with its record fingerprint and source.
-- Sample data is marked synthetic. It makes up 4,738 of the claimed questions.
+- Sample data is marked synthetic. It makes up 4,855 of the claimed questions.
 - In the harder set, picking by word overlap or by length does no better than a coin toss overall. The exceptions are under known limits.
 - The questions and answers are not published here, because Telegraph uses them as hidden test material.
 
 | State on 25 December 2026 | Records |
 |---|---|
-| Count (admitted or eligible) | 34,645 |
-| Waiting for Telegraph's check or a pool limit | 8,161 |
-| Held for a person to review | 10,474 |
-| Rejected | 3,572 |
+| Count (admitted or eligible) | 35,542 |
+| Waiting for Telegraph's check or a pool limit | 7,215 |
+| Held for a person to review | 10,491 |
+| Rejected | 3,604 |
 | Replaced by a newer record | 15 |
 | Sent since 17 December 2026 | 56,867 |
 
-The rejections were 2,233 questions off the subject, 772 answers under the minimum length, 460 too close to a question already in the pool, 87 answers in the wrong form and 20 sources Telegraph could not read. I also sent 8,086 records in November. They are not in any number here.
+The rejections were 2,233 questions off the subject, 772 answers under the minimum length, 492 too close to a question already in the pool, 87 answers in the wrong form and 20 sources Telegraph could not read. I also sent 8,086 records in November. They are not in any number here.
 
 ## 3. Repeatability
 
@@ -114,42 +114,42 @@ An AI assistant did the reading, working for me, so it is not an independent rev
 
 ## 4. Coverage and improvement
 
-- 131 of 136 task types have a counting question, and 125 have ten or more. In the claimed set it is 111 types, and 102 have ten or more.
-- The harder set has 2,589 counting questions over 33 task types. 2,172 of them, over 29 types, are in the claim.
-- Word matching is right 88.2% of the time across everything and 50.7% in the harder set.
+- 131 of 136 task types have a counting question, and 125 have ten or more. In the claimed set it is 111 types, and 103 have ten or more.
+- The harder set has 2,591 counting questions over 33 task types. 2,174 of them, over 29 types, are in the claim.
+- Word matching is right 88.1% of the time across everything and 50.7% in the harder set.
 
 | Kind of source | Counting questions |
 |---|---|
-| Public datasets | 15,656 |
-| Public records and live APIs | 13,320 |
-| Sample data written for the question, marked synthetic | 5,484 |
+| Public datasets | 16,334 |
+| Public records and live APIs | 13,355 |
+| Sample data written for the question, marked synthetic | 5,668 |
 | Datasets of human conversations | 70 |
 | Live data sources for prices, rates and temperatures | 115 |
 
-`SOURCES.csv` names all 141 sources with the licence each one states. The biggest are the Open-Meteo weather archive, the GLEIF company register, US government purchase orders and SEC filings.
+`SOURCES.csv` names all 143 sources with the licence each one states. The biggest are the Open-Meteo weather archive, the GLEIF company register, US government purchase orders and SEC filings.
 
 ## Missions these questions serve
 
-Each of Telegraph's 18 mission briefs names the task types it needs. I matched my claimed questions to those lists. 14,408 of them, over 69 task types, belong to at least one mission, and every mission has some. The other 6,100, over 42 task types, are in no mission list. A question can serve more than one mission, so the rows below add up to more than the claim.
+Each of Telegraph's 18 mission briefs names the task types it needs. I matched my claimed questions to those lists. 14,533 of them, over 69 task types, belong to at least one mission, and every mission has some. The other 6,368, over 42 task types, are in no mission list. A question can serve more than one mission, so the rows below add up to more than the claim.
 
 | Mission | Task types | Claimed questions | In the harder set |
 |---|---|---|---|
-| [1 Exchange](https://github.com/telegraphprotocol/bounties/issues/189) | 10 | 1,271 | 241 |
-| [2 Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) | 12 | 2,207 | 465 |
+| [1 Exchange](https://github.com/telegraphprotocol/bounties/issues/189) | 10 | 1,272 | 241 |
+| [2 Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) | 12 | 2,212 | 465 |
 | [3 Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) | 10 | 4,482 | 637 |
 | [4 Legal](https://github.com/telegraphprotocol/bounties/issues/192) | 11 | 4,960 | 451 |
-| [5 Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) | 9 | 3,849 | 561 |
-| [6 Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) | 11 | 1,879 | 627 |
+| [5 Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) | 9 | 3,853 | 561 |
+| [6 Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) | 11 | 1,936 | 627 |
 | [7 Consumer Platform](https://github.com/telegraphprotocol/bounties/issues/195) | 11 | 2,614 | 0 |
 | [8 Commodities](https://github.com/telegraphprotocol/bounties/issues/196) | 9 | 3,794 | 567 |
 | [9 Personal Agent](https://github.com/telegraphprotocol/bounties/issues/197) | 9 | 2,028 | 2 |
 | [10 Model Economy](https://github.com/telegraphprotocol/bounties/issues/198) | 11 | 3,006 | 28 |
-| [11 Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) | 9 | 2,478 | 570 |
-| [12 Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) | 13 | 4,048 | 677 |
+| [11 Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) | 9 | 2,482 | 570 |
+| [12 Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) | 13 | 4,052 | 677 |
 | [13 Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) | 10 | 3,516 | 441 |
 | [14 Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) | 7 | 1,051 | 76 |
-| [15 Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) | 10 | 836 | 24 |
-| [16 Business & Commerce](https://github.com/telegraphprotocol/bounties/issues/266) | 23 | 6,376 | 575 |
+| [15 Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) | 10 | 877 | 24 |
+| [16 Business & Commerce](https://github.com/telegraphprotocol/bounties/issues/266) | 23 | 6,451 | 575 |
 | [17 Healthcare & Life Sciences](https://github.com/telegraphprotocol/bounties/issues/267) | 7 | 4,171 | 155 |
 | [18 Science & Engineering](https://github.com/telegraphprotocol/bounties/issues/268) | 14 | 4,995 | 317 |
 
@@ -161,10 +161,10 @@ On 3 dates an AI agent put 71 of my questions to the live network through telegr
 
 ## Known limits
 
-- In 10 task types a simple word or length trick picks the better answer more often than it should. They hold 4,581 counting questions. The largest are IP reputation, smart contract audits and purchase orders.
+- In 9 task types a simple word or length trick picks the better answer more often than it should. They hold 4,618 counting questions. The largest are IP reputation, smart contract audits and purchase orders.
 - In the harder set, the DNS and CVE questions are weak: a program that sees only the answers can guess about 87% and 68% of them. Several types in the harder set have fewer than 20 counting questions, so their own scores say little.
 - The harder set does not separate two capable AI models.
-- 2,370 counting questions come from sources whose terms are not clear: XSum, MRPC, DefiLlama, football-data.co.uk, Inspec and Bitstamp. Some other datasets state no licence or list it as unknown, and `SOURCES.csv` marks each one.
+- 2,394 counting questions come from sources whose terms are not clear: XSum, MRPC, DefiLlama, football-data.co.uk, Inspec and Bitstamp. Some other datasets state no licence or list it as unknown, and `SOURCES.csv` marks each one.
 - In the weather verification questions the readings are real archive data, but the forecast being judged is a test case I wrote. Only the reference answer says so in the earlier ones.
 - Most of the fact checks use VitaminC, which edits its evidence on purpose. Those verdicts hold only for the source text given.
 - 990 sample data questions written on 23 and 24 December were mostly only reread, not worked out again by separate code.

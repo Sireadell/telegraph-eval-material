@@ -27,7 +27,7 @@ I also run a service on this network. It answered 10 of the 71 questions, and 2 
 
 ## Full requests and replies
 
-`MCP_TRANSCRIPTS.jsonl` has 11 exchanges with questions that are not in the pool, so I can show them. 3 replies were right, 2 partly, 4 wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
+`MCP_TRANSCRIPTS.jsonl` has 12 exchanges with questions that are not in the pool, so I can show them. 4 replies were right, 2 partly, 4 wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
