@@ -2,7 +2,7 @@
 
 Test questions with reference answers that I sent to Telegraph's evaluation pool during Season II Part 2, and a command that checks this page against Telegraph's own records.
 
-**I claim 20,901 questions across 111 task types.** On 25 December 2026, 35,542 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
+**I claim 21,383 questions across 111 task types.** On 26 December 2026, 36,413 of my questions counted, across 131 of the 136 types. I claim fewer than count because I left out every question that fails one of the rules below.
 
 ## Check it yourself
 
@@ -12,15 +12,15 @@ You need Node 18 or newer. There is nothing to install and no key.
 node check.mjs
 ```
 
-It reads every record from my wallet, recomputes the fingerprint of each batch and looks up each claimed question. On 25 December 2026 it took under a minute and printed:
+It reads every record from my wallet, recomputes the fingerprint of each batch and looks up each claimed question. On 26 December 2026 it took under a minute and printed:
 
 ```
 Batches that match the live records: 896 of 896
 Records sent since 17 December 2026: 56867
-Counting now: 35542 (inventory: 35542)
+Counting now: 36419 (inventory: 36413)
 Task types with a counting record: 131, with 10 or more: 125
-Claimed questions that count now: 20901 of 20901
-Questions asked through Telegraph's MCP server: 71 on 3 dates, 61 with a receipt. Agreed 27, partly 8, no 26, refused 10
+Claimed questions that count now: 21383 of 21383
+Questions asked through Telegraph's MCP server: 84 on 4 dates, 71 with a receipt. Agreed 32, partly 9, no 29, refused 14
 ```
 
 The counting number moves because Telegraph is still reading some of the questions.
@@ -41,7 +41,7 @@ The counting number moves because Telegraph is still reading some of the questio
 
 | Reason | Counting questions left out |
 |---|---|
-| Same wording as three others with only names or figures changed | 8,986 |
+| Same wording as three others with only names or figures changed | 9,375 |
 | Source terms do not clearly allow this use | 2,394 |
 | The answer is a label nobody could work out from the question | 2,359 |
 | Asks for the latest or current value without a date | 710 |
@@ -58,8 +58,8 @@ A score of 50% means the trick does not help.
 
 | Set | Questions | More words shared with the reference | Longer answer | Learned from the answers alone |
 |---|---|---|---|---|
-| All counting | 35,427 | 88.1% | 53.1% | 55.9% |
-| Claimed | 20,901 | 88.1% | 52.8% | 65.0% |
+| All counting | 36,298 | 88.3% | 53.0% | 55.9% |
+| Claimed | 21,383 | 88.3% | 52.7% | 65.0% |
 | Harder set | 2,591 | 50.7% | 50.6% | 51.6% |
 
 Word matching does well on most of my questions, because the better answer often repeats the reference. That is the biggest weakness of the whole set, so I built a harder one. In the harder set, about half of the right answers use different words from the reference, and the matching wrong answers borrow its words.
@@ -82,20 +82,20 @@ The first set separates them a little. The others do not. The harder set defeats
 ## 2. Integrity
 
 - Each claimed question is in `CLAIMED.csv` with its record fingerprint and source.
-- Sample data is marked synthetic. It makes up 4,855 of the claimed questions.
+- Sample data is marked synthetic. It makes up 5,013 of the claimed questions.
 - In the harder set, picking by word overlap or by length does no better than a coin toss overall. The exceptions are under known limits.
 - The questions and answers are not published here, because Telegraph uses them as hidden test material.
 
-| State on 25 December 2026 | Records |
+| State on 26 December 2026 | Records |
 |---|---|
-| Count (admitted or eligible) | 35,542 |
-| Waiting for Telegraph's check or a pool limit | 7,215 |
-| Held for a person to review | 10,491 |
-| Rejected | 3,604 |
+| Count (admitted or eligible) | 36,413 |
+| Waiting for Telegraph's check or a pool limit | 5,945 |
+| Held for a person to review | 10,871 |
+| Rejected | 3,623 |
 | Replaced by a newer record | 15 |
 | Sent since 17 December 2026 | 56,867 |
 
-The rejections were 2,233 questions off the subject, 772 answers under the minimum length, 492 too close to a question already in the pool, 87 answers in the wrong form and 20 sources Telegraph could not read. I also sent 8,086 records in November. They are not in any number here.
+The rejections were 2,252 questions off the subject, 772 answers under the minimum length, 492 too close to a question already in the pool, 87 answers in the wrong form and 20 sources Telegraph could not read. I also sent 9,885 records in November. They are not in any number here.
 
 ## 3. Repeatability
 
@@ -116,13 +116,13 @@ An AI assistant did the reading, working for me, so it is not an independent rev
 
 - 131 of 136 task types have a counting question, and 125 have ten or more. In the claimed set it is 111 types, and 103 have ten or more.
 - The harder set has 2,591 counting questions over 33 task types. 2,174 of them, over 29 types, are in the claim.
-- Word matching is right 88.1% of the time across everything and 50.7% in the harder set.
+- Word matching is right 88.3% of the time across everything and 50.7% in the harder set.
 
 | Kind of source | Counting questions |
 |---|---|
 | Public datasets | 16,334 |
-| Public records and live APIs | 13,355 |
-| Sample data written for the question, marked synthetic | 5,668 |
+| Public records and live APIs | 13,988 |
+| Sample data written for the question, marked synthetic | 5,906 |
 | Datasets of human conversations | 70 |
 | Live data sources for prices, rates and temperatures | 115 |
 
@@ -157,11 +157,11 @@ Mission 7 has no harder questions yet. `MISSIONS.csv` lists the task types behin
 
 ## 5. Use through Telegraph's MCP server
 
-On 3 dates an AI agent put 71 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 27 replies agreed with my reference, 8 partly did, 26 did not or gave nothing usable, and 10 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
+On 4 dates an AI agent put 84 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 32 replies agreed with my reference, 9 partly did, 29 did not or gave nothing usable, and 14 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
 
 ## Known limits
 
-- In 9 task types a simple word or length trick picks the better answer more often than it should. They hold 4,618 counting questions. The largest are IP reputation, smart contract audits and purchase orders.
+- In 9 task types a simple word or length trick picks the better answer more often than it should. They hold 4,641 counting questions. The largest are IP reputation, smart contract audits and purchase orders.
 - In the harder set, the DNS and CVE questions are weak: a program that sees only the answers can guess about 87% and 68% of them. Several types in the harder set have fewer than 20 counting questions, so their own scores say little.
 - The harder set does not separate two capable AI models.
 - 2,394 counting questions come from sources whose terms are not clear: XSum, MRPC, DefiLlama, football-data.co.uk, Inspec and Bitstamp. Some other datasets state no licence or list it as unknown, and `SOURCES.csv` marks each one.

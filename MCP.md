@@ -8,7 +8,7 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | Client | A small script of mine, pool-proof-client 1.0.0, on Node 22.23.2 |
 | Network | devnode.telegraphprotocol.com, test money |
 | Tools used | `tools/list`, `telegraph_account`, `telegraph_find_intents`, `telegraph_intent`, `telegraph_ask` |
-| Cost | About 0.01 USD in test money for each answered question, 0.58 USD in all by 25 December 2026 |
+| Cost | About 0.01 USD in test money for each answered question, 0.75 USD in all by 26 December 2026 |
 
 ## What came back
 
@@ -17,17 +17,18 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | 21 December 2026 | 28 | 10 | 4 | 13 | 1 |
 | 24 December 2026 | 30 | 11 | 2 | 10 | 7 |
 | 25 December 2026 | 13 | 6 | 2 | 3 | 2 |
-| Total | 71 | 27 | 8 | 26 | 10 |
+| 26 December 2026 | 13 | 5 | 1 | 3 | 4 |
+| Total | 84 | 32 | 9 | 29 | 14 |
 
-On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each, and on 25 December it picked 13 the same way.
+On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each, and on 25 and 26 December it picked 13 each day the same way.
 
-Every call is in `MCP_CALLS.csv`: the time, the task type, my reading of the reply, the cost, and the receipt and signal codes Telegraph returned. `node check.mjs` adds the calls up again. The refused calls have no receipt, because nothing was charged.
+Every call is in `MCP_CALLS.csv`: the time, the task type, my reading of the reply, the cost, and the receipt and signal codes Telegraph returned. `node check.mjs` adds the calls up again. Refused calls usually have no receipt, because nothing was charged. One on 26 December has a receipt: a general model was paid and said it could not answer.
 
-I also run a service on this network. It answered 10 of the 71 questions, and 2 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
+I also run a service on this network. It answered 10 of the 84 questions, and 2 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
 
 ## Full requests and replies
 
-`MCP_TRANSCRIPTS.jsonl` has 12 exchanges with questions that are not in the pool, so I can show them. 4 replies were right, 2 partly, 4 wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
+`MCP_TRANSCRIPTS.jsonl` has 15 exchanges with questions that are not in the pool, so I can show them. 7 replies were right, 2 partly, 4 wrong and 2 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
@@ -60,17 +61,18 @@ I looked the company up at GLEIF the same day. The LEI, the register number and 
 
 ## What I learned
 
+- **A yes or no market can come back as yes when the answer is no.** On 26 December I asked whether both teams scored in a 2022 football match that ended 0-2. Two services answered inside one reply. One said it could not resolve it. The other stated a score of 1-1 that did not happen. The reply read `outcome: unresolved` and `resolved_yes: true` at the same time. An app that reads only the second field would pay out the wrong side.
 - A return-policy reply can say "ineligible" for a return that is inside the time limit. I saw it on a made-up shop: 12 days used of 14. The main answer gave the right window but no yes or no.
 - **A question about Base can come back with an answer about another chain.** `ONCHAIN_METRIC_VERIFY_GENERAL` lists three chains: Ethereum, Polygon and Arbitrum. I asked three new questions about Base. Two replies were for Arbitrum and one was for Ethereum, and none had a warning. When I sent the chain separately as `base`, the network gave no answer, which is safer. All five exchanges are in `MCP_TRANSCRIPTS.jsonl`. I claim no Base or Optimism questions for this task type.
 - My reading goes by the main answer in the reply. In at least one case the right value was only in the detail below it, and I counted that as no.
 - Fewer than half of the live replies agreed with my reference, so these questions are not all easy for the network.
 - In one run both filing dates were right, but the same replies said the number of filings was 0. I counted those two as partly right.
 - One of my references was wrong: a source dataset labels a country as an organisation. That is my mistake, not the network's.
-- The refusals asked for an extra input, such as a period, that the question did not give in the form the service wanted.
+- Most refusals asked for an extra input, such as a period, that the question did not give in the form the service wanted.
 
 ## Limits
 
-- 58 questions are too few to say how good any one service is.
+- 84 questions are too few to say how good any one service is.
 - The AI text detection references are the source dataset's own labels. I did not check them separately, and I leave that task type out of my claim.
 - The results in `MCP_CALLS.csv` are my own reading of each reply.
 - Pool questions, their answers and service names are left out because the questions are hidden test material.

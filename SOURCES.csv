@@ -1,9 +1,9 @@
 source,questions_that_count,licence
-written by us,4718,own work
+written by us,4956,own work
 open-meteo.com,2121,CC BY 4.0
-search.gleif.org,1507,CC0 1.0
+search.gleif.org,1642,CC0 1.0
 www.usaspending.gov,1426,US government work
-www.sec.gov,1303,US government work
+www.sec.gov,1350,US government work
 nvd.nist.gov,1261,US government work
 github.com/nflverse/nfldata,1123,none stated
 huggingface.co/datasets/tals/vitaminc,939,cc-by-sa-3.0
@@ -19,33 +19,33 @@ huggingface.co/datasets/msc-smart-contract-auditing/audits-with-reasons,693,mit
 github.com/python/peps,626,none stated
 github.com/martj42/international_results,618,CC0 1.0
 github.com/nflverse/nflverse-data,566,CC-BY-4.0
+api.worldbank.org,558,CC BY 4.0
 huggingface.co/datasets/DFKI-SLT/few-nerd,545,cc-by-sa-4.0
 huggingface.co/datasets/hotpotqa/hotpot_qa,545,cc-by-sa-4.0
-api.worldbank.org,537,CC BY 4.0
+blockstream.info,526,"public record or API, site terms apply"
+etherscan.io,521,"public record or API, site terms apply"
 huggingface.co/datasets/SetFit/mrpc,468,none stated
-etherscan.io,467,"public record or API, site terms apply"
-router.project-osrm.org,438,ODbL 1.0 (OpenStreetMap data)
-blockstream.info,433,"public record or API, site terms apply"
+router.project-osrm.org,464,ODbL 1.0 (OpenStreetMap data)
+api.weather.gov,442,US government work
 github.com/venelinkochev/bin-list-data,432,CC-BY-4.0
-api.weather.gov,413,US government work
 huggingface.co/datasets/PolyAI/banking77,386,cc-by-4.0
+data.worldbank.org,377,CC BY 4.0
 huggingface.co/datasets/aadityaubhat/GPT-wiki-intro,347,"Creative Commons, version not stated"
-data.worldbank.org,344,CC BY 4.0
 www.football-data.co.uk,296,"public record or API, site terms apply"
 dns.google,286,"public record or API, site terms apply"
+polygonscan.com,285,"public record or API, site terms apply"
 huggingface.co/datasets/Jinyan1/COLING_2025_MGT_en,278,none stated
 huggingface.co/datasets/heegyu/news-category-dataset,276,cc-by-4.0
-polygonscan.com,264,"public record or API, site terms apply"
+optimistic.etherscan.io,274,"public record or API, site terms apply"
 huggingface.co/datasets/midas/inspec,263,none stated
-optimistic.etherscan.io,247,"public record or API, site terms apply"
+basescan.org,239,"public record or API, site terms apply"
 huggingface.co/datasets/copenlu/fever_gold_evidence,237,"cc-by-sa-3.0,gpl-3.0"
+bscscan.com,233,"public record or API, site terms apply"
 ftp.apnic.net,228,"public record or API, site terms apply"
-basescan.org,215,"public record or API, site terms apply"
 data.elexon.co.uk,205,"public record or API, site terms apply"
+arbiscan.io,202,"public record or API, site terms apply"
 www.bitstamp.net,185,"public record or API, site terms apply"
 api.llama.fi,183,"public record or API, site terms apply"
-arbiscan.io,175,"public record or API, site terms apply"
-bscscan.com,163,"public record or API, site terms apply"
 www.wikidata.org,158,CC0 1.0
 earth-search.aws.element84.com,156,Copernicus Sentinel data legal notice
 defillama.com,155,"public record or API, site terms apply"
@@ -67,17 +67,17 @@ huggingface.co/datasets/naver-clova-ix/cord-v2,90,cc-by-4.0
 archive.org,84,"public record or API, site terms apply"
 huggingface.co/datasets/bigcode/humanevalpack,83,mit
 data.sec.gov,83,"public record or API, site terms apply"
+gnosisscan.io,81,"public record or API, site terms apply"
 huggingface.co/datasets/google/boolq,80,cc-by-sa-3.0
 developers.google.com,75,"public record or API, site terms apply"
 huggingface.co/datasets/OpenAssistant/oasst2,70,apache-2.0
-gnosisscan.io,62,"public record or API, site terms apply"
 docs.chainalysis.com,60,"public record or API, site terms apply"
 docs.pytest.org,59,"public record or API, site terms apply"
 sre.google,55,"public record or API, site terms apply"
 data-api.binance.vision,52,"public record or API, site terms apply"
 github.com/telegraphprotocol/telegraph-docs,44,none stated
+meri.digitraffic.fi,42,"public record or API, site terms apply"
 stat.ripe.net,35,"public record or API, site terms apply"
-meri.digitraffic.fi,35,"public record or API, site terms apply"
 www.freddiemac.com,25,"public record or API, site terms apply"
 www.bing.com,22,"public record or API, site terms apply"
 tranco-list.eu,18,"public record or API, site terms apply"
