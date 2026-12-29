@@ -20,7 +20,7 @@ Records sent since 17 December 2026: 56867
 Counting now: 38236 (inventory: 38230)
 Task types with a counting record: 131, with 10 or more: 125
 Claimed questions that count now: 21801 of 21801
-Questions asked through Telegraph's MCP server: 110 on 6 dates, 95 with a receipt. Agreed 41, partly 12, no 37, refused 20
+Questions asked through Telegraph's MCP server: 123 on 7 dates, 103 with a receipt. Agreed 43, partly 13, no 42, refused 25
 ```
 
 The counting number moves because Telegraph is still reading some of the questions.
@@ -157,7 +157,7 @@ Mission 7 has no harder questions yet. `MISSIONS.csv` lists the task types behin
 
 ## 5. Use through Telegraph's MCP server
 
-On 6 dates an AI agent put 110 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 41 replies agreed with my reference, 12 partly did, 37 did not or gave nothing usable, and 20 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
+On 7 dates an AI agent put 123 of my questions to the live network through telegraph-protocol-mcp 2.4.4. 43 replies agreed with my reference, 13 partly did, 42 did not or gave nothing usable, and 25 were refused. `MCP_CALLS.csv` lists every call with its receipt, `MCP_TRANSCRIPTS.jsonl` has full requests and replies, and `MCP.md` explains the results and costs.
 
 ## Known limits
 

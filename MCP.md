@@ -8,7 +8,7 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | Client | A small script of mine, pool-proof-client 1.0.0, on Node 22.23.2 |
 | Network | devnode.telegraphprotocol.com, test money |
 | Tools used | `tools/list`, `telegraph_account`, `telegraph_find_intents`, `telegraph_intent`, `telegraph_ask` |
-| Cost | About 0.01 USD in test money for each answered question, 1.06 USD in all by 28 December 2026 |
+| Cost | About 0.01 USD in test money for each answered question, 1.19 USD in all by 29 December 2026 |
 
 ## What came back
 
@@ -20,17 +20,18 @@ I had an AI agent put some of my own pool questions to Telegraph through its MCP
 | 26 December 2026 | 13 | 5 | 1 | 3 | 4 |
 | 27 December 2026 | 13 | 4 | 2 | 3 | 4 |
 | 28 December 2026 | 13 | 5 | 1 | 5 | 2 |
-| Total | 110 | 41 | 12 | 37 | 20 |
+| 29 December 2026 | 13 | 2 | 1 | 5 | 5 |
+| Total | 123 | 43 | 13 | 42 | 25 |
 
-On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each, and on 25, 26, 27 and 28 December it picked 13 each day the same way.
+On 21 December I picked the questions by hand. On 24 December a script picked 30 task types at random and one question from each, and on 25, 26, 27, 28 and 29 December it picked 13 each day the same way.
 
 Every call is in `MCP_CALLS.csv`: the time, the task type, my reading of the reply, the cost, and the receipt and signal codes Telegraph returned. `node check.mjs` adds the calls up again. Refused calls usually have no receipt, because nothing was charged. A few have a receipt: a general model was paid and said it could not answer.
 
-I also run a service on this network. It answered 12 of the 110 questions, and 3 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
+I also run a service on this network. It answered 12 of the 123 questions, and 3 of those agreed with my reference. The column `answered_by_my_own_service` marks them.
 
 ## Full requests and replies
 
-`MCP_TRANSCRIPTS.jsonl` has 21 exchanges with questions that are not in the pool, so I can show them. 12 replies were right, 2 partly, 4 wrong and 3 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
+`MCP_TRANSCRIPTS.jsonl` has 24 exchanges with questions that are not in the pool, so I can show them. 15 replies were right, 2 partly, 4 wrong and 3 gave no answer. Each has a note on how I checked it. They are not in the table above. I left out one question on each of 24 and 25 December, because they turned out to be close to ones in the pool. The file leaves out service names and account details, and shortens nothing else in the answer. This is one of them.
 
 Request:
 
@@ -76,7 +77,7 @@ I looked the company up at GLEIF the same day. The LEI, the register number and 
 
 ## Limits
 
-- 110 questions are too few to say how good any one service is.
+- 123 questions are too few to say how good any one service is.
 - The AI text detection references are the source dataset's own labels. I did not check them separately, and I leave that task type out of my claim.
 - The results in `MCP_CALLS.csv` are my own reading of each reply.
 - Pool questions, their answers and service names are left out because the questions are hidden test material.
